@@ -1,6 +1,6 @@
 {
   "name": "react-native-vision-camera-better-preview",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A custom native preview output for React Native VisionCamera",
   "main": "./lib/module/index.js",
   "types": "./lib/typescript/src/index.d.ts",
