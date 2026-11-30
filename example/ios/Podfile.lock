@@ -2109,7 +2109,7 @@ PODS:
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - VisionCamera (5.2.4):
+  - VisionCamera (5.2.5):
     - hermes-engine
     - NitroImage
     - NitroModules
@@ -2159,7 +2159,7 @@ PODS:
     - ReactNativeDependencies
     - VisionCamera
     - Yoga
-  - VisionCameraWorklets (5.2.4):
+  - VisionCameraWorklets (5.2.5):
     - hermes-engine
     - NitroModules
     - RCTRequired
@@ -2522,9 +2522,9 @@ SPEC CHECKSUMS:
   ReactNativeDependencies: 6738e602b46fd24aa453cd58267ec3bb8bf29d27
   RNReanimated: 51c9f6dcd9787f260c9bb9ac28b097270f15c5fc
   RNWorklets: df88741a23d05ec2c27a49d91ef7c53f9bb850f3
-  VisionCamera: bd275acfc8307bfadc8f320880a14d196c243ef7
+  VisionCamera: b2f1c560064bca2ff47de9e8440b1ad72b8805aa
   VisionCameraBetterPreview: 8056c7306dd9b0232ac98d3cb204081cc9033d2c
-  VisionCameraWorklets: 02b8a518be01168864acef59e39bc9031bcf0567
+  VisionCameraWorklets: 1fd5c0ec3757ecb1cbcc6f18f388d26883e1e1b0
   Yoga: 18b74b3ade30bebc1904004dfaceae1dd02a330a
 
 PODFILE CHECKSUM: 267381931d2873e4486111b9027627b34d06e67d
